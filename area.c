@@ -2,8 +2,7 @@
 #define PI 3.14
 int main()
 {
-float radius;
-float area;
+float radius,area;
 printf("Enter the radius of circle");
 scanf("%d\n",&radius);
 area=(PI*radius*radius);
